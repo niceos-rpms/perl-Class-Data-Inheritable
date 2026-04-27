@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Class-Data-Inheritable-0.09.tar.gz",
+      "gost12": "8900845ab7a90df5ab322bc9492470058c7c0536843d40ded2104ab63c73baa6",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Class-Data-Inheritable-0.09.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RS/RSHERER/Class-Data-Inheritable-0.09.tar.gz",
+      "sha256": "44088d6e90712e187b8a5b050ca5b1c70efe2baa32ae123e9bd8f59f29f06e4d",
+      "size": 6087,
+      "token": "https://cpan.metacpan.org/authors/id/R/RS/RSHERER/Class-Data-Inheritable-0.09.tar.gz",
+      "wanted": "Class-Data-Inheritable-0.09.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Class-Data-Inheritable",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.09-1",
+    "name": "perl-Class-Data-Inheritable",
+    "release": "1",
+    "version": "0.09"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Class-Data-Inheritable.spec",
+    "gost12": "53b343166303f7beeac82e77c5e0906f40a6fe7eda3f904c40404f47412fe36f",
+    "preprocessed_sha256": "92d23d14397595d33fe3423357ecee420c150b3f7797421cddf85470ecfcf7e9",
+    "sha256": "3da85018d0fa106b1310dc0379805617bf2aa0cbb5cbdc6ab0564b81a6169768"
+  }
+}

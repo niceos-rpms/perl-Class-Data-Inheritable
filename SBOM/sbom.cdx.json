@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Class::Data::Inheritable"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Class-Data-Inheritable",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Class-Data-Inheritable"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3da85018d0fa106b1310dc0379805617bf2aa0cbb5cbdc6ab0564b81a6169768"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e751630f7ce1e759050cd1ef2a08f94a7f2807be85c3b0130e3f0bd146193621"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Class-Data-Inheritable@0.09-1",
+      "type": "library",
+      "version": "0.09-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "44088d6e90712e187b8a5b050ca5b1c70efe2baa32ae123e9bd8f59f29f06e4d"
+        }
+      ],
+      "name": "Class-Data-Inheritable-0.09.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RS/RSHERER/Class-Data-Inheritable-0.09.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Class-Data-Inheritable-0.09.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Class::Data::Inheritable"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Class-Data-Inheritable",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Class-Data-Inheritable"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.09-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3da85018d0fa106b1310dc0379805617bf2aa0cbb5cbdc6ab0564b81a6169768"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e751630f7ce1e759050cd1ef2a08f94a7f2807be85c3b0130e3f0bd146193621"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Class-Data-Inheritable@0.09-1",
+      "type": "library",
+      "version": "0.09-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

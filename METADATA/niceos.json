@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-class-data-inheritable:perl-class-data-inheritable:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Class-Data-Inheritable@0.09-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "e751630f7ce1e759050cd1ef2a08f94a7f2807be85c3b0130e3f0bd146193621",
+  "metadata_format": 2,
+  "package_dir": "perl-Class-Data-Inheritable",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Class-Data-Inheritable.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Class-Data-Inheritable-0.09.tar.gz",
+        "gost12": "8900845ab7a90df5ab322bc9492470058c7c0536843d40ded2104ab63c73baa6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Class-Data-Inheritable-0.09.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RS/RSHERER/Class-Data-Inheritable-0.09.tar.gz",
+        "sha256": "44088d6e90712e187b8a5b050ca5b1c70efe2baa32ae123e9bd8f59f29f06e4d",
+        "size": 6087,
+        "token": "https://cpan.metacpan.org/authors/id/R/RS/RSHERER/Class-Data-Inheritable-0.09.tar.gz",
+        "wanted": "Class-Data-Inheritable-0.09.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.09-1",
+    "gost12": "53b343166303f7beeac82e77c5e0906f40a6fe7eda3f904c40404f47412fe36f",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Class-Data-Inheritable",
+    "preprocessed_sha256": "92d23d14397595d33fe3423357ecee420c150b3f7797421cddf85470ecfcf7e9",
+    "release": "1",
+    "sha256": "3da85018d0fa106b1310dc0379805617bf2aa0cbb5cbdc6ab0564b81a6169768",
+    "summary": "Inheritable class data for Perl classes",
+    "url": "https://metacpan.org/pod/Class::Data::Inheritable",
+    "version": "0.09"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
